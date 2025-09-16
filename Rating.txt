@@ -1,0 +1,10 @@
+"⭐ Turn numbers into ratings instantly in Google Sheets → Just use `@rating` 🎉"
+## ⭐ Workflow: Create Star Rating in Google Sheets
+
+1️⃣ **Select the range** where you want ratings 📍
+2️⃣ Press **Ctrl + Shift + @** ⌨️
+3️⃣ Type this format:
+
+@rating
+
+4️⃣ ✅ Done! If you change the number → the ⭐ star rating updates automatically
